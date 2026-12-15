@@ -1,0 +1,35 @@
+@charset "utf-8";
+
+/*
+   New Perspectives on HTML5 and CSS3, 8th Edition
+   Tutorial 8
+   Review Assignment
+
+   Cinema Penguin Styles for Media
+   Author: Gabriel Garcia
+   Date:   12/13/26
+
+   Filename: cp_media2.css
+
+*/
+
+/* Media Styles */
+
+audio, video {
+   display: block;
+   width: 95%;
+   margin: 20px auto;
+}
+
+/* Track Styles */
+
+video::cue {
+   background-color: transparent;
+   text-shadow: 1px 1px 2px rgba(0, 0, 0, 1);
+   color: rgb(255, 177, 66);
+   font: 1.2em sans-serif;
+}
+
+video::cue(.Title) {
+   font: 2em serif;
+}
